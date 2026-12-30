@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoviesFunda — Discover Movies</title>
+    <meta
+      name="description"
+      content="MoviesFunda is a cinematic movie discovery site for moviesfunda.online. Browse trending titles, search films, watch trailers, and save a personal watchlist."
+    />
+    <link rel="canonical" href="https://moviesfunda.online/" />
+    <meta property="og:site_name" content="MoviesFunda" />
+    <meta property="og:title" content="MoviesFunda — Discover Movies" />
+    <meta property="og:url" content="https://moviesfunda.online/" />
+    <meta
+      property="og:description"
+      content="Browse trending movies, search titles, watch official trailers, and keep a personal watchlist on MoviesFunda."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a class="logo" href="#/" aria-label="MoviesFunda home">
+          <span class="logo-mark">MF</span>
+          <span class="logo-text" data-site-name>MoviesFunda</span>
+        </a>
+
+        <nav class="nav" id="mainNav" aria-label="Primary">
+          <a href="#/" data-nav="home">Home</a>
+          <a href="#/movies" data-nav="movies">Movies</a>
+          <a href="#/genres" data-nav="genres">Genres</a>
+          <a href="#/watchlist" data-nav="watchlist">Watchlist</a>
+        </nav>
+
+        <form class="search-form" id="searchForm" role="search">
+          <label class="sr-only" for="searchInput">Search movies</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search movies..."
+            autocomplete="off"
+          />
+        </form>
+
+        <div class="header-actions">
+          <a class="icon-btn" href="#/watchlist" aria-label="Open watchlist">
+            <span id="watchlistCount">0</span>
+          </a>
+          <a class="icon-btn settings-btn" href="#/settings" aria-label="API settings">API</a>
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="demo-banner hidden" id="demoBanner">
+      <p>
+        Demo catalog is showing. Add your third-party API key in
+        <a href="#/settings">Settings</a> to load live movies.
+      </p>
+    </div>
+
+    <main id="app" class="app" tabindex="-1"></main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong data-site-name>MoviesFunda</strong>
+          <p>Movie discovery, trailers, and a personal watchlist.</p>
+          <p>
+            <a data-site-url data-site-host href="https://moviesfunda.online">moviesfunda.online</a>
+          </p>
+        </div>
+        <p class="attrib">
+          This product uses the TMDB API but is not endorsed or certified by TMDB.
+          Posters and metadata belong to their respective owners.
+        </p>
+      </div>
+    </footer>
+
+    <div class="toast hidden" id="toast" role="status"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/demo-data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
